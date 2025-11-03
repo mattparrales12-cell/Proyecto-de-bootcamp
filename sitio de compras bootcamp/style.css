@@ -1,0 +1,48 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+.bg-siman {
+    background-color: #b71c1c !important;
+}
+
+
+.hero {
+    background: url('https://via.placeholder.com/1200x400') no-repeat center/cover;
+    height: 60vh;
+}
+
+.btn-siman {
+    background-color: #ffcc00;
+    color: #b71c1c;
+    font-weight: bold;
+    border: none;
+}
+
+.btn-siman:hover {
+    background-color: #e6b800;
+    color: #a00;
+}
+
+
+footer {
+    background-color: #333;
+}
+
+.contacto form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    margin-bottom: 5rem;
+}
+
+.contacto input, .contacto textarea {
+    padding: 0.8em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+
